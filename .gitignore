@@ -1,0 +1,25 @@
+# Virtual Environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Dataset
+dataset/
+
+# Database
+predictions.db
+
+# Uploaded images
+static/uploads/
+
+# Generated reports
+static/reports/
+
+# IDE files
+.vscode/
+.idea/
+
+# Environment variables
+.env
